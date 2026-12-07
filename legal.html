@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conditions de service — Solution Lead</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0b0a08">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .legal-page { padding: 130px 0 80px; }
+    .legal-page .container { max-width: 800px; }
+    .legal-page h1 { margin-bottom: .6rem; font-size: clamp(2rem, 4vw, 3rem); }
+    .legal-page h2 { margin: 2.6rem 0 .7rem; font-size: 1.4rem; }
+    .legal-page p, .legal-page li { color: var(--muted); font-size: .95rem; line-height: 1.75; }
+    .legal-page ul { list-style: disc; padding-left: 1.2rem; display: grid; gap: .35rem; }
+    .legal-page a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .legal-back { display: inline-flex; align-items: center; gap: .4rem; margin-bottom: 2rem; font-size: .85rem; color: var(--muted); }
+    .legal-back:hover { color: var(--accent); }
+    .legal-updated { margin-top: .5rem; font-size: .8rem; color: var(--muted-2); }
+    .legal-note { margin-top: 2rem; padding: 1rem 1.2rem; border: 1px dashed var(--line-strong); border-radius: 12px; font-size: .8rem; color: var(--muted-2); }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Solution Lead — accueil">
+        <img src="logo-320.png" alt="Solution Lead" width="68" height="40">
+      </a>
+      <a class="btn btn-ghost" href="index.html">Retour à la page</a>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="container">
+      <a class="legal-back" href="index.html">&larr; Retour</a>
+
+      <h1>Conditions de service</h1>
+      <p class="legal-updated">Dernière mise à jour : <span id="legal-date">2026</span></p>
+
+      <h2 id="conditions">1. Objet</h2>
+      <p>La présente page présente les services de génération de rendez-vous et de systèmes d'acquisition offerts par Solution Lead. Les modalités détaillées (prix, volume, territoire, garantie) sont précisées dans l'entente signée avec chaque client.</p>
+
+      <h2>2. Aucune garantie de résultats</h2>
+      <p>Rien sur ce site ne constitue une promesse ou une garantie de résultats ou de revenus futurs. Les chiffres et témoignages présentés sont illustratifs et ne représentent pas des gains moyens, exacts ou garantis. Les résultats varient selon le marché, l'offre, la capacité de l'entreprise et la qualité du suivi commercial.</p>
+
+      <h2>3. Rendez-vous et territoire</h2>
+      <p>Un seul entrepreneur est accepté par territoire, sous réserve de disponibilité. Un rendez-vous est considéré comme qualifié lorsqu'il respecte les critères convenus dans l'entente. Les rendez-vous non qualifiés sont remplacés selon les modalités prévues à l'entente.</p>
+
+      <h2>4. Communications</h2>
+      <p>En soumettant le formulaire, vous acceptez d'être contacté par courriel, téléphone ou SMS au sujet de votre demande. Vous pouvez vous désabonner en tout temps en répondant STOP à un SMS ou en écrivant à <a href="mailto:info@solutionlead.ca">info@solutionlead.ca</a>.</p>
+
+      <h2>5. Propriété des données</h2>
+      <p>Les coordonnées des prospects générés pour un client lui appartiennent, dans les limites prévues à l'entente et des lois applicables.</p>
+
+      <h2>6. Responsabilité</h2>
+      <p>Dans la mesure permise par la loi, Solution Lead ne peut être tenue responsable des dommages indirects découlant de l'utilisation de ce site ou des services. Le site est fourni « tel quel ».</p>
+
+      <h2>7. Droit applicable</h2>
+      <p>Les présentes conditions sont régies par les lois du Québec et du Canada. Tout litige relève des tribunaux compétents du district judiciaire de Longueuil, Québec.</p>
+
+      <h2>8. Contact</h2>
+      <p>Solution Lead — 202-3181 Mnt Saint-Hubert, Saint-Hubert, QC<br>
+      <a href="tel:+15149185206">+1 (514) 918-5206</a> · <a href="mailto:info@solutionlead.ca">info@solutionlead.ca</a></p>
+
+      <h2 id="confidentialite">Confidentialité</h2>
+      <p>Pour connaître les renseignements collectés, les cookies utilisés (dont le pixel Meta, avec votre consentement) et vos droits, consultez la <a href="https://www.solutionlead.ca/politique-de-confidentialite" target="_blank" rel="noopener">politique de confidentialité de Solution Lead</a>.</p>
+
+      <p class="legal-note">Gabarit à faire valider par le client ou son avocat avant la mise en ligne. Remplacez le texte par les conditions officielles de Solution Lead.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-legal">
+        <p>© <span id="year">2026</span> Solution Lead. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("legal-date").textContent = new Date().toLocaleDateString("fr-CA", { year: "numeric", month: "long" });
+  </script>
+</body>
+</html>

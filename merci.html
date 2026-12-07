@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre demande est reçue — Solution Lead</title>
+  <meta name="description" content="Regardez la vidéo puis choisissez directement votre créneau d'appel avec Solution Lead.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0b0a08">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:site_name" content="Solution Lead">
+  <meta property="og:title" content="Choisissez votre créneau — Solution Lead">
+  <meta property="og:description" content="Votre demande est reçue. Regardez la vidéo et réservez votre appel diagnostic.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+</head>
+<body data-page="merci" class="thanks-page">
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header class="site-header is-scrolled" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Solution Lead — accueil">
+        <img src="logo-320.png" alt="Solution Lead" width="68" height="40">
+      </a>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+15149185206">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.5a12 12 0 0 0 6.4 6.4L17 13l4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          <span>+1 (514) 918-5206</span>
+        </a>
+        <a class="btn btn-ghost header-cta" href="index.html">Retour</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="thanks-main">
+    <div class="container">
+
+      <div class="thanks-head reveal">
+        <p class="step-badge"><span class="pulse-dot" aria-hidden="true"></span>Étape 2 sur 2 · Votre demande est reçue</p>
+        <h1>Dernière étape<span id="thanks-name-wrap">, <span id="thanks-name"></span></span>&nbsp;: réservez votre appel.</h1>
+        <p class="thanks-sub">Regardez la courte vidéo ci-dessous, puis choisissez directement l'heure qui vous convient dans le calendrier. L'appel dure 15 minutes, sans engagement.</p>
+      </div>
+
+      <div class="widgets">
+
+        <!-- ── Widget 1 : vidéo ── -->
+        <section class="widget reveal" aria-labelledby="video-title">
+          <div class="widget-head">
+            <span class="widget-num" aria-hidden="true">1</span>
+            <div>
+              <h2 id="video-title">Regardez la vidéo</h2>
+              <p>Quelques secondes pour comprendre comment nous remplissons votre agenda.</p>
+            </div>
+          </div>
+          <div class="video-frame">
+            <video id="intro-video" controls autoplay muted playsinline preload="auto" poster="assets/video-poster.jpg">
+              <source src="assets/solution-lead.mp4" type="video/mp4">
+              Votre navigateur ne peut pas lire la vidéo. Vous pouvez nous joindre au
+              <a href="tel:+15149185206">+1 (514) 918-5206</a>.
+            </video>
+            <button type="button" class="video-sound" id="video-sound" aria-label="Activer le son de la vidéo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 9.5v5h3.2l4.3 3.5V6L7.2 9.5H4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="m16 9.5 4 5m0-5-4 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+              <span>Activer le son</span>
+            </button>
+          </div>
+          <p class="widget-note">La vidéo démarre automatiquement, sans son. Activez le son pour l'écouter.</p>
+        </section>
+
+        <!-- ── Widget 2 : calendrier ── -->
+        <section class="widget widget-calendar reveal" aria-labelledby="calendar-title">
+          <div class="widget-head">
+            <span class="widget-num" aria-hidden="true">2</span>
+            <div>
+              <h2 id="calendar-title">Choisissez votre créneau</h2>
+              <p>Sélectionnez l'heure de votre appel diagnostic de 15 minutes.</p>
+            </div>
+          </div>
+          <div class="calendar-frame">
+            <iframe id="calendar-frame" title="Calendrier de réservation Solution Lead" loading="lazy" hidden></iframe>
+            <div class="calendar-placeholder" id="calendar-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M3.5 9.5h17M8 3v4m8-4v4M8 13h2m4 0h2m-8 3.5h2m4 0h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+              <p class="calendar-placeholder-title">Le calendrier s'affiche ici</p>
+              <p>Ajoutez votre lien de réservation dans <code>config.js</code> (champ <code>calendarUrl</code>) pour l'activer.</p>
+              <a class="btn btn-ghost btn-sm" href="tel:+15149185206">Réserver par téléphone</a>
+            </div>
+          </div>
+          <p class="widget-note">Aucun engagement · Appel de 15 minutes · Aucune carte de crédit</p>
+        </section>
+
+      </div>
+
+      <p class="thanks-help">
+        Un problème avec le calendrier ou la vidéo ?
+        <a href="tel:+15149185206">Appelez-nous au +1 (514) 918-5206</a> — on vous aide tout de suite.
+      </p>
+
+    </div>
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Solution Lead — accueil">
+            <img src="logo-320.png" alt="Solution Lead" width="120" height="70">
+          </a>
+          <p>Systèmes d'acquisition pour entrepreneurs de services et de construction. Croissance prévisible, garantie et mesurable.</p>
+        </div>
+        <div class="footer-links">
+          <a href="tel:+15149185206">+1 (514) 918-5206</a>
+          <a href="mailto:info@solutionlead.ca">info@solutionlead.ca</a>
+          <a href="https://www.solutionlead.ca/politique-de-confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a>
+          <a href="legal.html#conditions">Conditions de service</a>
+          <button type="button" class="link-btn" id="cookie-settings">Gérer les cookies</button>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p>Rien sur cette page ne constitue une promesse ou une garantie de résultats ou de revenus futurs. Les chiffres financiers mentionnés sont illustratifs.</p>
+        <p>Ce site ne fait pas partie du site web de Facebook ni de Meta Platforms, Inc. FACEBOOK et META sont des marques de Meta Platforms, Inc.</p>
+        <p>© <span id="year">2026</span> Solution Lead. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════ CONSENTEMENT COOKIES ══════════ -->
+  <div class="consent-banner" id="consent-banner" hidden>
+    <p><strong>Cookies publicitaires.</strong> On utilise le pixel Meta pour mesurer nos campagnes et vous montrer des publicités pertinentes. Vous pouvez accepter ou refuser.</p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-ghost btn-sm" id="consent-decline">Refuser</button>
+      <button type="button" class="btn btn-primary btn-sm" id="consent-accept">Accepter</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

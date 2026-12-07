@@ -181,6 +181,22 @@ Une fois le domaine final connu, remplacez `og:image` (`logo-320.png`) par une *
 - **Coordonnées** : `config.js` + liens `tel:` / `mailto:` dans `index.html`.
 - **Textes** : directement dans `index.html`.
 
+## 8. Dépôt Git
+
+- **Dépôt local** : `C:\Users\Thinkpad\Documents\landingpage`
+- **Dépôt distant** : https://github.com/solutionlead-mont/landingpage
+- **Branche** : `main`
+
+Pour publier une modification :
+
+```bash
+git add -A
+git commit -m "Description du changement"
+git push
+```
+
+Pour un déploiement automatique, connectez ce dépôt à **Cloudflare Pages** (ou activez **GitHub Pages** → branche `main`, dossier `/`).
+
 ## ⚠️ Avant la mise en ligne
 
 - [ ] Confirmer l'offre exacte : « 30 rendez-vous en 30 jours ou vous ne payez pas », paiement au rendez-vous, exclusivité territoriale.
